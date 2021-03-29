@@ -7,3 +7,7 @@
 ## Week 2 (March 9 - March 14, 2021)
 * Installed and setup ns3-dev.
 * Installed and setup NesT.
+## Week 3 (March 15 - March 28, 2021)
+* Written code for prp connection in ns3 and nest.
+* Generated cwnd plots.
+* Also tried the same for dumbbell topology. (Debugging)
