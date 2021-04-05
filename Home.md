@@ -1,4 +1,4 @@
-# This is a Wiki for Assignment #1 in CO469
+2# This is a Wiki for Assignment #1 in CO469
 # Weekly progress
 ## Week 1 (March 5 - March 7, 2021)
 * Completed the setting up of a GitHub repository for this project.
@@ -11,3 +11,6 @@
 * Written code for prp connection in ns3 and nest.
 * Generated cwnd plots.
 * Also tried the same for dumbbell topology. (Debugging)
+## Week 4 (March 29 - April 5, 2021)
+* Disabled the offload.
+* Generated graphs for cwnd and rtt (ns3 & nest), throughput(ns3).
