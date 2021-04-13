@@ -14,6 +14,6 @@
 ## Week 4 (March 29 - April 5, 2021)
 * Disabled the offload.
 * Generated graphs for cwnd and rtt (ns3 & nest), throughput(ns3).
-## Week 4 (March 6 - April 11, 2021)
+## Week 5 (March 6 - April 11, 2021)
 * Setting the graphs (setting parameters in both graphs)
 * Matching graphs by plotting both on single graph.
