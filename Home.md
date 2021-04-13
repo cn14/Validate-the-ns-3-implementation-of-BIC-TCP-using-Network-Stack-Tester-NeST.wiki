@@ -5,8 +5,8 @@
 * Added course instructor as a collaborator.
 * Read the base paper of TCP-BIC.
 ## Week 2 (March 9 - March 14, 2021)
-* Installed and setup ns3-dev.
-* Installed and setup NesT.
+* Installed and set up ns3-dev.
+* Installed and set up NesT.
 ## Week 3 (March 15 - March 28, 2021)
 * Written code for prp connection in ns3 and nest.
 * Generated cwnd plots.
@@ -15,5 +15,4 @@
 * Disabled the offload.
 * Generated graphs for cwnd and rtt (ns3 & nest), throughput(ns3).
 ## Week 5 (March 6 - April 11, 2021)
-* Setting the graphs (setting parameters in both graphs)
-* Matching graphs by plotting both on single graph.
+* Tweaking/setting  parameters/variables  in ns3 and nest  to match the graph
